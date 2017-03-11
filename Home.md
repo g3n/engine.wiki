@@ -1,7 +1,7 @@
 ## Introduction
 
 G3N is an OpenGL 3D Game Engine written in Go.
-It can also be used to write a Go applications that need to show a dynamic 3D representation of a scene,
+It can also be used to write Go applications that need to show a dynamic 3D representation of a scene,
 not necessarily games. There is a basic GUI support.
 
 3D spatial audio support (through OpenAL) is optional and allows any object in a 3D scene to play a sound
