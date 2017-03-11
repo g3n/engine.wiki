@@ -15,7 +15,6 @@ not necessarily games. There is a basic GUI support.
 Currently the only documentation is the engine API reference at:[![GoDoc](https://godoc.org/github.com/g3n/engine?status.svg)](https://godoc.org/github.com/g3n/engine).
 Currently the best way to learn how to use the engine is to see the source code of the demos from [G3ND](https://github.com/g3n/g3nd).
 
-
-We will try in the future to write user guide topics in this wiki to explain the engine concepts.
+We intend in the future to write/update/complete the following topics to build an user guide:
 
 [[Scene graph]]
