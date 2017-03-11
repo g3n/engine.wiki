@@ -19,3 +19,8 @@ We intend in the future to write/update/complete the following topics to build a
 
 * [[Scene graph]]
 * [[3D math]]
+* [[Geometry]]
+* [[Material]]
+* [[Mesh]]
+* [[Shader]]
+
