@@ -17,10 +17,14 @@ Currently the best way to learn how to use the engine is to see the source code 
 
 We intend in the future to write/update/complete the following topics to build an user guide:
 
-* [[Scene graph]]
 * [[3D math]]
+* [[Scene graph]]
+* [[Camera]]
+* [[Light]]
 * [[Geometry]]
 * [[Material]]
 * [[Mesh]]
 * [[Shader]]
+* [[Renderer]]
+
 
