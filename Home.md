@@ -1,1 +1,2 @@
-This is a work in progress.
+# Introduction
+G3N is an OpenGL 3D Game Engine written in Go.
