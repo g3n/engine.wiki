@@ -1,6 +1,3 @@
-
-
-## Introduction
 <img align="right" width="135" src="https://github.com/g3n/g3nd/blob/master/data/images/g3n_logo.png" alt="G3N Banner"/>
 
 **g3n** is an OpenGL 3D Game Engine written in Go.
