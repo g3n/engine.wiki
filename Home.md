@@ -10,7 +10,7 @@ Currently the only documentation is the engine API reference [![GoDoc](https://g
 
 The best way to learn how to use the engine is to see the source code of the demos from [G3ND](https://github.com/g3n/g3nd).
 
-We intend in the future to write/update/complete the following topics to build an user guide:
+We intend in the future to write/update/complete the following topics to build a user guide:
 
 * [[3D math]]
 * [[Scene graph]]
