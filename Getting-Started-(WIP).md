@@ -142,3 +142,5 @@ import (
 ```
 	app.Run()
 ```
+
+### Next steps → Read through the [Guides and Tutorials](https://github.com/g3n/engine/wiki/Guides-and-Tutorials).
