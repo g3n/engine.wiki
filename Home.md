@@ -45,6 +45,63 @@ Install the development files of OpenAL and Vorbis using [Homebrew](https://brew
 
   `go get -u github.com/g3n/engine/...`
 
+## Hello G3N
+
+  The code below is a basic "hello world" application 
+  ([hellog3n](https://github.com/g3n/demos/tree/master/hellog3n))
+  that shows a blue torus.
+  You can download and install `hellog3n` via:
+    
+    go get -u github.com/g3n/demos/hellog3n
+
+  For more complex demos please see the [G3N demo program](https://github.com/g3n/g3nd).
+
+  ```Go
+  package main
+
+  import (
+      "github.com/g3n/engine/util/application"
+      "github.com/g3n/engine/geometry"
+      "github.com/g3n/engine/material"
+      "github.com/g3n/engine/math32"
+      "github.com/g3n/engine/graphic"
+      "github.com/g3n/engine/light"
+  )
+
+  func main() {
+
+      app, _ := application.Create(application.Options{
+          Title:  "Hello G3N",
+          Width:  800,
+          Height: 600,
+      })
+
+      // Create a blue torus and add it to the scene
+      geom := geometry.NewTorus(1, .4, 12, 32, math32.Pi*2)
+      mat := material.NewPhong(math32.NewColor("DarkBlue"))
+      torusMesh := graphic.NewMesh(geom, mat)
+      app.Scene().Add(torusMesh)
+
+      // Add lights to the scene
+      ambientLight := light.NewAmbient(&math32.Color{1.0, 1.0, 1.0}, 0.8)
+      app.Scene().Add(ambientLight)
+      pointLight := light.NewPoint(&math32.Color{1, 1, 1}, 5.0)
+      pointLight.SetPosition(1, 0, 2)
+      app.Scene().Add(pointLight)
+
+      // Add an axis helper to the scene
+      axis := graphic.NewAxisHelper(0.5)
+      app.Scene().Add(axis)
+
+      app.CameraPersp().SetPosition(0, 0, 3)
+      app.Run()
+  }
+  ```
+
+  <p align="center">
+    <img style="float: right;" src="https://github.com/g3n/demos/blob/master/hellog3n/screenshot.png" alt="hellog3n Screenshot"/>
+  </p>
+
 ## Documentation
 
 The complete engine API reference can be found here: [![GoDoc](https://godoc.org/github.com/g3n/engine?status.svg)](https://godoc.org/github.com/g3n/engine).
