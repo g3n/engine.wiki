@@ -13,6 +13,22 @@ The g3n project is a game engine for Google Go (golang).
 
 ## Installing on Linux
 
+For Fedora, install the required packages:
+
+```
+$ sudo dnf -y install xorg-x11-proto-devel mesa-libGL mesa-libGL-devel openal-soft \
+  openal-soft-devel libvorbis libvorbis-devel glfw-devel libXi-devel
+```
+
+For CentOS 7, enable the EPEL repo then install the same packages as for Fedora above:
+
+```
+$ sudo yum -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+```
+
+Remember to use `yum` instead of `dnf` for the package installation command.
+
+
 ## Installing on FreeBSD
 
 # Hello, g3n!
