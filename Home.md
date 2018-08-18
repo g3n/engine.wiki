@@ -10,7 +10,7 @@ It can be used to write cross-platform Go applications that show rich and dynami
 
   **Go 1.8+** is required. The engine also requires the system to have an **OpenGL driver** and a **GCC-compatible C compiler**.
 
-  On Unix-based systems the engine depends on some C libraries that can be installed using the appropriate distribution package manager.
+  On Unix-based systems the engine depends on some C libraries that can be installed using the appropriate distribution package manager. See below for OS specific requirements.
 
 ### Ubuntu/Debian-like
 
