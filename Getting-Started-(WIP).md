@@ -23,7 +23,8 @@ $ sudo dnf -y install xorg-x11-proto-devel mesa-libGL mesa-libGL-devel openal-so
 For CentOS 7, enable the EPEL repo then install the same packages as for Fedora above:
 
 ```
-$ sudo yum -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+$ sudo yum -y install \
+  https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 ```
 
 Remember to use `yum` instead of `dnf` for the package installation command.
