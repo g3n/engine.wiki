@@ -8,7 +8,12 @@ not necessarily games. A basic integrated GUI framework is provided, and 3D spat
 
 Currently the only documentation is the engine API reference [![GoDoc](https://godoc.org/github.com/g3n/engine?status.svg)](https://godoc.org/github.com/g3n/engine).
 
-The best way to learn how to use the engine is to see the source code of the demos from [G3ND](https://github.com/g3n/g3nd).
+There is the beginning of a Getting Started Guide, and there is a page listing Guides and Tutorials which should help.
+
+* https://github.com/g3n/engine/wiki/Getting-Started-(WIP)
+* https://github.com/g3n/engine/wiki/Guides-and-Tutorials
+
+Along with those, a good to learn how to use the engine is to see the source code of the demos from [G3ND](https://github.com/g3n/g3nd).
 
 We intend in the future to write/update/complete the following topics to build a user guide:
 
