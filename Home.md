@@ -40,7 +40,7 @@ Install the development files of OpenAL and Vorbis using [Homebrew](https://brew
 
 ## Installation
 
-  Having installed the dependencies above, the following command will download the engine along with all its Go dependencies:
+  Having installed the system dependencies above, the following command will download the engine along with all its Go dependencies:
 
   `go get -u github.com/g3n/engine/...`
 
